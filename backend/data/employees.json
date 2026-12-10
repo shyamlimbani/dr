@@ -1,0 +1,45 @@
+[
+  {
+    "_id": "manual-id-002",
+    "fullName": "Conflict Employee",
+    "mobileNumber": "9999999999",
+    "role": "Staff",
+    "employeeId": "EMP-002"
+  },
+  {
+    "_id": "rrv4dmamq6f82me",
+    "fullName": "New Non-Conflicting Employee",
+    "mobileNumber": "8888888888",
+    "email": "",
+    "address": "",
+    "role": "Staff",
+    "perDayCharge": 0,
+    "joiningDate": "2026-06-09",
+    "notes": "",
+    "profilePhoto": "",
+    "status": "Active",
+    "employeeId": "EMP-003",
+    "password": "123456",
+    "loginAccess": true,
+    "createdAt": "2026-06-09T09:11:58.790Z",
+    "updatedAt": "2026-06-09T09:11:58.790Z"
+  },
+  {
+    "_id": "501ne1dmr6ab4d0",
+    "fullName": "shyam",
+    "mobileNumber": "+91 9512405140",
+    "email": "",
+    "address": "",
+    "role": "Studio",
+    "perDayCharge": 0,
+    "joiningDate": "2026-07-04",
+    "notes": "",
+    "profilePhoto": "",
+    "status": "Active",
+    "employeeId": "EMP-004",
+    "password": "7622@Shyam",
+    "loginAccess": true,
+    "createdAt": "2026-07-04T11:34:05.268Z",
+    "updatedAt": "2026-07-04T11:47:47.052Z"
+  }
+]
